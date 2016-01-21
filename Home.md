@@ -30,31 +30,31 @@ Gistの一覧など、大体の情報は取得できるっぽい
 プルリクエストの取得や設定
 
 ■ Repositories
-List your repositories
-List user repositories
-List organization repositories
-List all public repositories
-Create
-Get
-Edit
-List contributors
-List languages
-List Teams
-List Tags
-List Branches
-Get Branch
-Enabling and disabling branch protection
-Delete a Repository
+* List your repositories
+* List user repositories
+* List organization repositories
+* List all public repositories
+* Create
+* Get
+* Edit
+* List contributors
+* List languages
+* List Teams
+* List Tags
+* List Branches
+* Get Branch
+* Enabling and disabling branch protection
+* Delete a Repository
 
 ■ Search
-Search repositories
-Search code
-Search issues
-Search users
-Text match metadata
+* Search repositories
+* Search code
+* Search issues
+* Search users
+* Text match metadata
 
 ■ Users
-Get a single user
-Get the authenticated user
-Update the authenticated user
-Get all users
+* Get a single user
+* Get the authenticated user
+* Update the authenticated user
+* Get all users
