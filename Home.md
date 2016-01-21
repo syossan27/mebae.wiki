@@ -3,7 +3,7 @@
 # アクティビティ
 イベントやお知らせ、スター、ウォッチリポジトリなどの一覧を取得できたりする。
 
-## Events
+### Events
 * List public events
 * List repository events
 * List issue events for a repository
@@ -15,7 +15,7 @@
 * List public events performed by a user
 * List events for an organization
 
-## Event Types & Payloads
+### Event Types & Payloads
 * CommitCommentEvent
 * CreateEvent
 * DeleteEvent
@@ -42,10 +42,10 @@
 * TeamAddEvent
 * WatchEvent
 
-## Feeds
+### Feeds
 * List Feeds
 
-## Notifications
+### Notifications
 * Notification Reasons
 * List your notifications
 * List your notifications in a repository
@@ -57,14 +57,14 @@
 * Set a Thread Subscription
 * Delete a Thread Subscription
 
-## Starring
+### Starring
 * List Stargazers
 * List repositories being starred
 * Check if you are starring a repository
 * Star a repository
 * Unstar a repository
 
-## Watching
+### Watching
 * List watchers
 * List repositories being watched
 * Get a Repository Subscription
@@ -93,7 +93,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Delete a gist
 * Custom media types
 
-## Comments
+### Comments
 * List comments on a gist
 * Get a single comment
 * Create a comment
@@ -104,27 +104,27 @@ Gistの一覧など、大体の情報は取得できるっぽい
 # Gitデータ
 ブランチやタグなどの情報取得や設定
 
-## Blobs
+### Blobs
 * Get a Blob
 * Create a Blob
 * Custom media types
 
-## Commits
+### Commits
 * Get a Commit
 * Create a Commit
 
-## References
+### References
 * Get a Reference
 * Get all References
 * Create a Reference
 * Update a Reference
 * Delete a Reference
 
-## Tags
+### Tags
 * Get a Tag
 * Create a Tag Object
 
-## Trees
+### Trees
 * Get a Tree
 * Get a Tree Recursively
 * Create a Tree
@@ -139,11 +139,11 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Edit an issue
 * Custom media types
 
-## Assignees
+### Assignees
 * List assignees
 * Check assignee
 
-## Comments
+### Comments
 * List comments on an issue
 * List comments in a repository
 * Get a single comment
@@ -152,12 +152,12 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Delete a comment
 * Custom media types
 
-## Events
+### Events
 * List events for an issue
 * List events for a repository
 * Get a single event
 
-## Labels
+### Labels
 * List all labels for this repository
 * Get a single label
 * Create a label
@@ -170,7 +170,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Remove all labels from an issue
 * Get labels for every issue in a milestone
 
-## Milestones
+### Milestones
 * List milestones for a repository
 * Get a single milestone
 * Create a milestone
@@ -188,27 +188,27 @@ Gistの一覧など、大体の情報は取得できるっぽい
 
 それぞれ一覧が取得できたりする模様
 
-## Emojis
+### Emojis
 * Lists all the emojis available to use on GitHub.
 
-## Gitignore
+### Gitignore
 * Listing available templates
 * Get a single template
 
-## Licenses
+### Licenses
 * List all licenses
 * Get an individual license
 * Get a repository's license
 * Get the contents of a repository's license
 
-## Markdown
+### Markdown
 * Render an arbitrary Markdown document
 * Render a Markdown document in raw mode
 
-## Meta
+### Meta
 * This endpoint provides information about GitHub.com, the service.
 
-## Rate Limit
+### Rate Limit
 * The overview documentation describes the rate limit rules.
 
 # オーガナイゼーション
@@ -220,7 +220,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Get an organization
 * Edit an organization
 
-## Members
+### Members
 * Members list
 * Check membership
 * Add a member
@@ -236,7 +236,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Get your organization membership
 * Edit your organization membership
 
-## Migrations
+### Migrations
 * Start a migration
 * Get a list of migrations
 * Get the status of a migration
@@ -244,7 +244,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Delete a migration archive
 * Unlock a repository
 
-## Teams
+### Teams
 * List teams
 * Get team
 * Create team
@@ -263,7 +263,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Remove team repository
 * List user teams
 
-## Webhooks
+### Webhooks
 * Scopes & Restrictions
 * List hooks
 * Get single hook
@@ -287,7 +287,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Merge a pull request (Merge Button)
 * Custom media types
 
-## Review Comments
+### Review Comments
 * List comments on a pull request
 * List comments in a repository
 * Get a single comment
@@ -313,13 +313,13 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Enabling and disabling branch protection
 * Delete a Repository
 
-## Collaborators
+### Collaborators
 * List collaborators
 * Check if a user is a collaborator
 * Add user as a collaborator
 * Remove user as a collaborator
 
-## Comments
+### Comments
 * List commit comments for a repository
 * List comments for a single commit
 * Create a commit comment
@@ -328,12 +328,12 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Delete a commit comment
 * Custom media types
 
-## Commits
+### Commits
 * List commits on a repository
 * Get a single commit
 * Compare two commits
 
-## Contents
+### Contents
 * Get the README
 * Get contents
 * Create a file
@@ -342,38 +342,38 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Get archive link
 * Custom media types
 
-## Deploy Keys
+### Deploy Keys
 * List deploy keys
 * Get a deploy key
 * Add a new deploy key
 * Edit a deploy key
 * Remove a deploy key
 
-## Deployments
+### Deployments
 * List Deployments
 * Create a Deployment
 * Update a Deployment
 * List Deployment Statuses
 * Create a Deployment Status
 
-## Downloads
+### Downloads
 * List downloads for a repository
 * Get a single download
 * Delete a download
 
-## Forks
+### Forks
 * List forks
 * Create a fork
 
-## Merging
+### Merging
 * Perform a merge
 
-## Pages
+### Pages
 * Get information about a Pages site
 * List Pages builds
 * List latest Pages build
 
-## Releases
+### Releases
 * List releases for a repository
 * Get a single release
 * Get the latest release
@@ -387,19 +387,19 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Edit a release asset
 * Delete a release asset
 
-## Statistics
+### Statistics
 * Get contributors list with additions, deletions, and commit counts
 * Get the last year of commit activity data
 * Get the number of additions and deletions per week
 * Get the weekly commit count for the repository owner and everyone else
 * Get the number of commits per hour in each day
 
-## Statuses
+### Statuses
 * Create a Status
 * List Statuses for a specific Ref
 * Get the combined Status for a specific Ref
 
-## Webhooks
+### Webhooks
 * List hooks
 * Get single hook
 * Create a hook
@@ -423,12 +423,12 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Update the authenticated user
 * Get all users
 
-## Emails
+### Emails
 * List email addresses for a user
 * Add email address(es)
 * Delete email address(es)
 
-## Followers
+### Followers
 * List followers of a user
 * List users followed by another user
 * Check if you are following a user
@@ -436,7 +436,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Follow a user
 * Unfollow a user
 
-## Public Keys
+### Public Keys
 * List public keys for a user
 * List your public keys
 * Get a single public key
@@ -444,7 +444,7 @@ Gistの一覧など、大体の情報は取得できるっぽい
 * Update a public key
 * Delete a public key
 
-## Administration (Enterprise)
+### Administration (Enterprise)
 * Promote an ordinary user to a site administrator
 * Demote a site administrator to an ordinary user
 * Suspend a user
